@@ -11,4 +11,4 @@ Disk 500GB<br>
 $ sudo apt-get install python-pip python-dev   # for Python 2.7<br>
 $ pip install tensorflow <br>
 
-2)
+2) Clone [Facenet](https://github.com/davidsandberg/facenet)
