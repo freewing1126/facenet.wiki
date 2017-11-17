@@ -6,9 +6,11 @@ Intel® Core™ i5-4460 CPU @ 3.20GHz <br>
 Memory 4GB<br>
 Disk 500GB<br>
 
-## Install Independencies
+## Install Dependencies
 1) Installing TensorFlow by native pip<br>
 $ sudo apt-get install python-pip python-dev   # for Python 2.7<br>
 $ pip install tensorflow <br>
 
 2) Clone [Facenet](https://github.com/davidsandberg/facenet)
+
+3)Python Dependencies [requirements](https://github.com/davidsandberg/facenet/blob/master/requirements.txt)
