@@ -1,10 +1,10 @@
 # A Guide to Operate the Facenet Profect Forked from davidsandberg.
 
 ## Working Environment
-Ubuntu 16.04 LTS
-Intel® Core™ i5-4460 CPU @ 3.20GHz 
-Memory 4GB
-Disk 500GB
+Ubuntu 16.04 LTS<br>
+Intel® Core™ i5-4460 CPU @ 3.20GHz <br>
+Memory 4GB<br>
+Disk 500GB<br>
 
 ## Installing TensorFlow without GPU suport
 ### Installing with native pip
