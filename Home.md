@@ -8,5 +8,5 @@ Disk 500GB<br>
 
 ## Installing TensorFlow without GPU suport
 ### Installing with native pip
-$ sudo apt-get install python-pip python-dev   # for Python 2.7
+$ sudo apt-get install python-pip python-dev   # for Python 2.7<br>
 $ pip install tensorflow 
