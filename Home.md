@@ -10,7 +10,5 @@ Disk 500GB<br>
 1) Installing TensorFlow by native pip<br>
 $ sudo apt-get install python-pip python-dev   # for Python 2.7<br>
 $ pip install tensorflow <br>
-
-2) Clone [Facenet](https://github.com/davidsandberg/facenet)<br>.
-
+2) Clone [Facenet](https://github.com/davidsandberg/facenet).<br>
 3) Python [Dependencies](https://github.com/davidsandberg/facenet/blob/master/requirements.txt).
